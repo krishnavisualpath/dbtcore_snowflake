@@ -1,0 +1,13 @@
+sources:
+  - name: airbnb
+    schema: raw
+    tables:
+      - name: hosts
+        identifier: raw_hosts
+        description: "Raw data for hosts from Airbnb"
+      - name: listings
+        identifier: raw_listings
+        description: "Raw data for listings from Airbnb"
+      - name: reviews
+        identifier: raw_reviews
+        description: "Raw data for reviews from Airbnb"
